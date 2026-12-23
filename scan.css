@@ -1,0 +1,7 @@
+*{box-sizing:border-box;font-family:system-ui,Tahoma,sans-serif}body{margin:0;min-height:100vh;color:#fff;background:linear-gradient(140deg,#071a12,#0b1e3a,#3b0a14);padding:20px}
+.card{width:min(480px,94vw);margin:auto;background:#0d1626e8;border:1px solid #ffffff22;border-radius:28px;padding:24px;text-align:center}
+h1{margin:4px 0}video{width:100%;border-radius:20px;background:#000;aspect-ratio:1;object-fit:cover}
+input,button{width:100%;padding:14px;border-radius:999px;border:0;font-size:16px;margin-top:10px}
+input{text-align:center;direction:ltr}button{font-weight:900;color:#fff;background:linear-gradient(90deg,#16a34a,#f59e0b);cursor:pointer}
+#result{margin-top:16px;font-weight:800;line-height:1.9}.kid{width:150px;height:150px;object-fit:cover;border-radius:50%;border:5px solid #22c55e}
+.call{display:block;margin-top:10px;padding:14px;border-radius:999px;background:#16a34a;color:#fff;text-decoration:none;font-weight:900}
